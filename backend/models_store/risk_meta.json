@@ -1,0 +1,1 @@
+{"best_model": "random_forest", "labels": ["High", "Low", "Medium"], "feature_columns": ["severity", "ward_criticality", "age_days", "category_code"]}

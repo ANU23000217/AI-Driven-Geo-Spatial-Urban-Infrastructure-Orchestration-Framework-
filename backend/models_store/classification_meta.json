@@ -1,0 +1,1 @@
+{"best_model": "logreg", "labels": ["drainage", "electricity", "garbage", "park_maintenance", "pothole", "streetlight", "traffic_signal", "water_leakage"]}
